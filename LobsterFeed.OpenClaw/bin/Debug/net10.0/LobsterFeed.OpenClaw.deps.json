@@ -1,0 +1,92 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LobsterFeed.OpenClaw/1.0.0": {
+        "dependencies": {
+          "LobsterFeed.Core": "1.0.0",
+          "LobsterFeed.Engine": "1.0.0",
+          "LobsterFeed.Intelligence": "1.0.0",
+          "LobsterFeed.MultiLevel": "1.0.0"
+        },
+        "runtime": {
+          "LobsterFeed.OpenClaw.dll": {}
+        }
+      },
+      "LobsterFeed.Core/1.0.0": {
+        "runtime": {
+          "LobsterFeed.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LobsterFeed.Engine/1.0.0": {
+        "dependencies": {
+          "LobsterFeed.Core": "1.0.0"
+        },
+        "runtime": {
+          "LobsterFeed.Engine.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LobsterFeed.Intelligence/1.0.0": {
+        "dependencies": {
+          "LobsterFeed.Core": "1.0.0",
+          "LobsterFeed.Engine": "1.0.0"
+        },
+        "runtime": {
+          "LobsterFeed.Intelligence.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LobsterFeed.MultiLevel/1.0.0": {
+        "dependencies": {
+          "LobsterFeed.Core": "1.0.0",
+          "LobsterFeed.Engine": "1.0.0"
+        },
+        "runtime": {
+          "LobsterFeed.MultiLevel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LobsterFeed.OpenClaw/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LobsterFeed.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LobsterFeed.Engine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LobsterFeed.Intelligence/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LobsterFeed.MultiLevel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

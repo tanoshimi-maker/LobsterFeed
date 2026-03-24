@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\LobsterFeed.Core\LobsterFeed.Core.csproj" />
+    <ProjectReference Include="..\LobsterFeed.Engine\LobsterFeed.Engine.csproj" />
+    <ProjectReference Include="..\LobsterFeed.Intelligence\LobsterFeed.Intelligence.csproj" />
+    <ProjectReference Include="..\LobsterFeed.MultiLevel\LobsterFeed.MultiLevel.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
