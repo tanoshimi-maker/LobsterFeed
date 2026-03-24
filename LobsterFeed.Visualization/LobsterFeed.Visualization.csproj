@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\LobsterFeed.Core\LobsterFeed.Core.csproj" />
+    <ProjectReference Include="..\LobsterFeed.DataFeed\LobsterFeed.DataFeed.csproj" />
+    <ProjectReference Include="..\LobsterFeed.Engine\LobsterFeed.Engine.csproj" />
+    <ProjectReference Include="..\LobsterFeed.Intelligence\LobsterFeed.Intelligence.csproj" />
+    <ProjectReference Include="..\LobsterFeed.RealTime\LobsterFeed.RealTime.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Kline.ico</ApplicationIcon>
+    <StartupObject>LobsterFeed.Visualization.App</StartupObject>
+  </PropertyGroup>
+
+</Project>

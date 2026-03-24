@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="LobsterFeed.Core/LobsterFeed.Core.csproj" />
+  <Project Path="LobsterFeed.Engine/LobsterFeed.Engine.csproj" />
+  <Project Path="LobsterFeed.Intelligence/LobsterFeed.Intelligence.csproj" />
+  <Project Path="LobsterFeed.DataFeed/LobsterFeed.DataFeed.csproj" />
+  <Project Path="LobsterFeed.RealTime/LobsterFeed.RealTime.csproj" />
+  <Project Path="LobsterFeed.MultiLevel/LobsterFeed.MultiLevel.csproj" />
+  <Project Path="LobsterFeed.OpenClaw/LobsterFeed.OpenClaw.csproj" />
+  <Project Path="LobsterFeed.Visualization/LobsterFeed.Visualization.csproj" />
+  <Project Path="LobsterFeed.Tests/LobsterFeed.Tests.csproj" />
+</Solution>
