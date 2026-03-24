@@ -1,0 +1,11 @@
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\bin\Debug\net10.0\LobsterFeed.Core.deps.json
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\bin\Debug\net10.0\LobsterFeed.Core.dll
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\bin\Debug\net10.0\LobsterFeed.Core.pdb
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.AssemblyInfoInputs.cache
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.AssemblyInfo.cs
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.csproj.CoreCompileInputs.cache
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.dll
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\refint\LobsterFeed.Core.dll
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\LobsterFeed.Core.pdb
+C:\LobsterFeed\LobsterFeed\LobsterFeed.Core\obj\Debug\net10.0\ref\LobsterFeed.Core.dll
